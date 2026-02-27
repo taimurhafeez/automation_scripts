@@ -266,8 +266,6 @@ def main():
 
     if not url:
         print("\nUsage: python prow_navigator.py <prow_url>")
-        print("\nExample:")
-        print("  python prow_navigator.py https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/...")
         print("\nOr copy the URL to clipboard and run without arguments.")
         sys.exit(1)
 
@@ -301,9 +299,6 @@ def main():
 
     except Exception as e:
         print(f"\nError: {e}")
-        print("\nMake sure you have Chrome and chromedriver installed.")
-        print("Install with: pip install selenium")
-        print("And download chromedriver from: https://chromedriver.chromium.org/")
         sys.exit(1)
 
     finally:
